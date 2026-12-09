@@ -1,0 +1,17 @@
+
+
+Where to apply - Linear Data Structures - Array , String, Linked List
+
+Conditions
+
+Arrays 
+
+1. Sorted or sorting will make it easier
+2. Merge / Rearrange / Remove Duplicate
+3. Find pair/tripplet/quadriple
+4. Dont use extra space
+
+
+Linked List
+
+1. Detect Cycle

@@ -1,4 +1,4 @@
-package Hashing;
+package Pattern_Wise_Problems.Hashing;
 
 import java.util.Arrays;
 import java.util.HashMap;

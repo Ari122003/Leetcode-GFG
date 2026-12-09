@@ -1,4 +1,4 @@
-package Hashing;
+package Pattern_Wise_Problems.Hashing;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -132,8 +132,7 @@ public class Second_highest_freq {
         // Second-highest frequency = 1
         //
         // Answer = 2
-        int[] arr = {1, 1, 2};
-
+        int[] arr = { 1, 1, 2 };
 
         /*
          * STEP 1: Create the frequency map
@@ -143,11 +142,10 @@ public class Second_highest_freq {
          *
          * Map<Integer, Integer>
          *
-         * Key   = element
+         * Key = element
          * Value = frequency
          */
         Map<Integer, Integer> map = new HashMap<>();
-
 
         /*
          * Traverse the array and calculate the frequency
@@ -180,7 +178,6 @@ public class Second_highest_freq {
         for (int e : arr) {
             map.put(e, map.getOrDefault(e, 0) + 1);
         }
-
 
         /*
          * STEP 2: Find the highest frequency.
@@ -215,7 +212,6 @@ public class Second_highest_freq {
             mostHigestFreq = Math.max(mostHigestFreq, counts);
 
         }
-
 
         /*
          * STEP 3: Find the second-highest DISTINCT frequency.
@@ -268,7 +264,6 @@ public class Second_highest_freq {
             }
         }
 
-
         /*
          * STEP 4: Check whether a second-highest frequency exists.
          *
@@ -295,7 +290,6 @@ public class Second_highest_freq {
 
             return;
         }
-
 
         /*
          * STEP 5: Find the element(s) having the second-highest

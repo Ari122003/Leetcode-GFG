@@ -1,5 +1,5 @@
 
-package Two_Pointer;
+package Pattern_Wise_Problems.Two_Pointer;
 
 import java.util.Arrays;
 
