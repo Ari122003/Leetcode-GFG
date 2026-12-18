@@ -1,0 +1,28 @@
+
+Principle:
+
+1.left and right pointer forms the window 
+
+2.both left and right moves to right 
+
+Conditions:-
+
+1. Where to apply - Arrays or Strings
+
+2. Subarrays and Substring
+
+3. Asking - Max, Min, Longest, Shortest, Sum/Avg/Count, At most K/At least k/Exactly k
+
+Type of windoes :- 
+
+Fixed - Length is given
+
+
+How to solve :
+
+1. Detect the pattern
+2. Fix or variable window
+3. Get info of the window (size, sum, max)
+4. New winfow info
+
+
