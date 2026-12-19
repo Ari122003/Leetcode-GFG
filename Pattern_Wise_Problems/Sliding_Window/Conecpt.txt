@@ -1,11 +1,11 @@
 
-Principle:
+PRINCIPLE:
 
 1.left and right pointer forms the window 
 
 2.both left and right moves to right 
 
-Conditions:-
+CONDITIONS:-
 
 1. Where to apply - Arrays or Strings
 
@@ -13,12 +13,12 @@ Conditions:-
 
 3. Asking - Max, Min, Longest, Shortest, Sum/Avg/Count, At most K/At least k/Exactly k
 
-Type of windoes :- 
+TYPE OF WINDOWS :- 
 
 Fixed - Length is given
 
 
-How to solve :
+HOW TO SOLVE
 
 1. Detect the pattern
 2. Fix or variable window
@@ -26,3 +26,34 @@ How to solve :
 4. New winfow info
 
 
+PATTERN
+
+Fixed size:
+// Build initial window of size K.
+
+while (right < n) {
+
+    // Process current window and update answer.
+
+    // Remove outgoing element.
+    // Move left and right forward.
+    // Add incoming element (if right < n).
+}
+
+Variable size
+while (right < n) {
+
+    // Expand window (add incoming element).
+
+    while (/* window condition requires shrinking */) {
+
+        // Process current window and update answer.
+
+        // Remove outgoing element.
+        left++;
+    }
+
+    right++;
+
+    
+}
