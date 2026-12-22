@@ -85,7 +85,7 @@
  * - No additional data structure is required.
  */
 
-public class Maximum_size_subarray_sum {
+public class Minimum_size_subarray_sum {
 
     public static void main(String[] args) {
 
